@@ -1,0 +1,15 @@
+{
+  "name": "exampleimport",
+  "version": "1.0.0",
+  "main": "ex.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "sami",
+  "license": "ISC",
+  "type": "module",
+  "description": "",
+  "dependencies": {
+    "random-word": "^3.0.0"
+  }
+}
